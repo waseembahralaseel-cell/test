@@ -1,0 +1,13 @@
+{
+  "name": "example-custom-element",
+  "version": "0.0.22",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "vite"
+  },
+  "dependencies": {
+    "@quilted/threads": "^3.0.0",
+    "@remote-dom/core": "workspace:*"
+  }
+}

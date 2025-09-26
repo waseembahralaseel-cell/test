@@ -1,0 +1,7 @@
+{
+  "extends": "@quilted/typescript/tsconfig.package.json",
+  "compilerOptions": {
+    "jsxImportSource": "preact"
+  },
+  "references": [{"path": "../core"}, {"path": "../signals"}]
+}
