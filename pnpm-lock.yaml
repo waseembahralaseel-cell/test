@@ -57,8 +57,8 @@ importers:
   examples/custom-element:
     dependencies:
       '@quilted/threads':
-        specifier: ^3.0.0
-        version: 3.0.0(@preact/signals-core@1.8.0)
+        specifier: ^4.0.1
+        version: 4.0.1(@preact/signals-core@1.12.1)
       '@remote-dom/core':
         specifier: workspace:*
         version: link:../../packages/core
@@ -75,8 +75,8 @@ importers:
         specifier: ^1.3.0
         version: 1.3.0(preact@10.22.1)
       '@quilted/threads':
-        specifier: ^3.0.0
-        version: 3.0.0(@preact/signals-core@1.8.0)
+        specifier: ^4.0.1
+        version: 4.0.1(@preact/signals-core@1.12.1)
       '@remote-dom/compat':
         specifier: workspace:*
         version: link:../../packages/compat
@@ -1309,6 +1309,9 @@ packages:
       '@babel/core': 7.x
       vite: 2.x || 3.x || 4.x || 5.x
 
+  '@preact/signals-core@1.12.1':
+    resolution: {integrity: sha512-BwbTXpj+9QutoZLQvbttRg5x3l5468qaV2kufh+51yha1c53ep5dY4kTuZR35+3pAZxpfQerGJiQqg34ZNZ6uA==}
+
   '@preact/signals-core@1.8.0':
     resolution: {integrity: sha512-OBvUsRZqNmjzCZXWLxkZfhcgT+Fk8DDcT/8vD6a1xhDemodyy87UJRJfASMuSD8FaAIeGgGm85ydXhm7lr4fyA==}
 
@@ -1356,8 +1359,8 @@ packages:
       '@babel/types':
         optional: true
 
-  '@quilted/events@2.1.1':
-    resolution: {integrity: sha512-fR72FXN7F/luMIDiVh7uvR3M3IWDBJuSAct3yV4IvQTnapv5Fw5BkOFueqSBaWmcSG8Yx/sCC3yhApF/rdvmTg==}
+  '@quilted/events@2.1.3':
+    resolution: {integrity: sha512-4fHaSLND8rmZ+tce9/4FNmG5UWTRpFtM54kOekf3tLON4ZLLnYzjjldELD35efd7+lT5+E3cdkacqc56d+kCrQ==}
     engines: {node: '>=14.0.0'}
 
   '@quilted/graphql@3.3.7':
@@ -1411,11 +1414,11 @@ packages:
     resolution: {integrity: sha512-ljvQ5cDF+0IHiegAJXESaC//Os5BepyOpuHIessLagoReUiEyvqNxuvxWFsO+4/KwrSnCTw89nfUji+KA6Skjw==}
     engines: {node: '>=14.0.0'}
 
-  '@quilted/threads@3.0.0':
-    resolution: {integrity: sha512-9/+Tjkf/ueRMqqSFjyhvWFmWrAziKzBCFAvCKloB+lBbPjChl64q3/TBUyVN1N53Rzh8XXWtFMyI4o/RHqfHew==}
+  '@quilted/threads@4.0.1':
+    resolution: {integrity: sha512-P2BqhLaBGaGqEklcBqJSWci9h/RECXAQ3hk3Jt1gBgO8n3NeFnUeTtCQczwyp4/59B4TTBsE4o7s0TWgUxVQ9A==}
     engines: {node: '>=14.0.0'}
     peerDependencies:
-      '@preact/signals-core': ^1.6.0
+      '@preact/signals-core': ^1.8.0
     peerDependenciesMeta:
       '@preact/signals-core':
         optional: true
@@ -4650,6 +4653,8 @@ snapshots:
       - preact
       - supports-color
 
+  '@preact/signals-core@1.12.1': {}
+
   '@preact/signals-core@1.8.0': {}
 
   '@preact/signals@1.3.0(preact@10.22.1)':
@@ -4703,7 +4708,7 @@ snapshots:
   '@quilted/async@0.4.21':
     dependencies:
       '@quilted/assets': 0.1.4
-      '@quilted/events': 2.1.1
+      '@quilted/events': 2.1.3
       '@quilted/signals': 0.2.2
       '@types/web': 0.0.59
 
@@ -4715,9 +4720,9 @@ snapshots:
       '@babel/traverse': 7.25.6
       '@babel/types': 7.25.6
 
-  '@quilted/events@2.1.1':
+  '@quilted/events@2.1.3':
     dependencies:
-      '@preact/signals-core': 1.8.0
+      '@preact/signals-core': 1.12.1
 
   '@quilted/graphql@3.3.7':
     dependencies:
@@ -4798,18 +4803,18 @@ snapshots:
 
   '@quilted/signals@0.2.2':
     dependencies:
-      '@preact/signals-core': 1.8.0
-      '@quilted/events': 2.1.1
+      '@preact/signals-core': 1.12.1
+      '@quilted/events': 2.1.3
 
   '@quilted/testing@0.1.6':
     dependencies:
       '@types/jest': 27.5.2
 
-  '@quilted/threads@3.0.0(@preact/signals-core@1.8.0)':
+  '@quilted/threads@4.0.1(@preact/signals-core@1.12.1)':
     dependencies:
-      '@quilted/events': 2.1.1
+      '@quilted/events': 2.1.3
     optionalDependencies:
-      '@preact/signals-core': 1.8.0
+      '@preact/signals-core': 1.12.1
 
   '@quilted/typescript@0.4.2': {}
 
